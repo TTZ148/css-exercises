@@ -1,0 +1,19 @@
+.class {
+    background-color: RGB(255, 182, 193);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#id1 {
+    color: RGB(0, 0, 255);
+    font-size: 36px;
+}
+
+.p2 {
+    font-size: 24px;
+}
+
+#id2 {
+    background-color: RGB(144, 238, 144);
+    font-size: 24px;
+    font-style: bold;
+}
