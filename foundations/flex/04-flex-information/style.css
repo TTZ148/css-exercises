@@ -7,9 +7,26 @@ img {
   height: 100px;
 }
 
+
 .title {
   font-size: 36px;
   font-weight: 900;
+  text-align: center;
+}
+
+.Grouped {
+  display: flex;
+  justify-content: space-evenly;
+  margin-right: 100px;
+  margin-left: 100px;
+}
+
+.Group2 {
+  display: flex;
+  justify-content: space-evenly;
+  margin-right: 200px;
+  margin-left: 200px;
+  gap: 32px; 
 }
 
 /* do not edit this footer */
