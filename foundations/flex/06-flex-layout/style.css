@@ -5,10 +5,15 @@ body {
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
 }
 
 img {
   width: 600px;
+  align-self: center;
 }
 
 button {
@@ -23,4 +28,53 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+}
+
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+  margin: 16px;
+  width: auto;
+}
+
+.footer{
+  background: grey;
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+  margin: 16px;
+}
+
+.left-links{
+  width: auto;
+}
+
+ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 36px;
+  margin-right: 36px;
+}
+
+.content{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  flex: 1;
+}
+
+.buttons{
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.input{
+  display: flex;
+  justify-content: center;
 }
